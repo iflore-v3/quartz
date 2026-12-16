@@ -1,6 +1,5 @@
 
-**Taslaktır!**
-
+#Taslak 
 ## Önemli Başarılar
 
 **2022: Alperen Tüpürtü** – Uluslarası Gümüş Madalya 🥈
@@ -25,8 +24,10 @@ Sizin başarınızı da ekleyelim mi?
 ## Tarihçe
 ### Tarih Öncesi (-2011)
 ...
-### Mavişehir Yılları ve Bornova'ya Dönüş (2011-2015)
+### Mavişehir Yılları ve Bornova'ya Dönüş (2011-2016)
 ...
+- [[Dönemcilik]] ve [[Demokrasi]]...
+- https://github.com/madprogramer/IFLBOTS
 ### Yeni Bilgisayar Odası + Sertaç Hoca Dönemi (2016-2019)
 ...
 - Gamedev
