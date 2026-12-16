@@ -1,3 +1,3 @@
-yahut pansiyon.
+Yahut pansiyon.
 
 #Taslak
