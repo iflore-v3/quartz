@@ -1,6 +1,4 @@
 ---
-title: Welcome to Quartz
+title: IFLOR-V3
 ---
-
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Başlamak için: [[İFLOR Hakkında]].
