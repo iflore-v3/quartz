@@ -6,4 +6,4 @@
 
 - Zaman zaman [[Bilgisayar Olimpiyatları]] gruplarında paylaşılan Gandalf Rave videosu bu odada çekilmişti.
 
-![[https://youtu.be/OhT_PKqsmKc]]
+![](https://youtu.be/OhT_PKqsmKc)
