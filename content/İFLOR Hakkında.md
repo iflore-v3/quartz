@@ -12,7 +12,8 @@ Bir zamanlar, [ekşisözlük](https://eksisozluk.com/izmir-fen-lisesi--33659) sa
 Bu site, yani https://iflor.neocities.org, 2024'te başlatılmış bir viki projesidir. Sitemiz, [Quartz](https://github.com/jackyzha0/quartz) ve [Obsidian](https://obsidian.md/) bazlıdır.
 
 Sitedeki bilgiler iştirakçilerin derlemiş oldukları rivayetlerden (folklor) gelir. Nesnellik adına sağlam dayanağımız olarak kullanılan kaynaklar arasında bunlar yer alır:
+* [[Hasan Korkmaz]]'ın sitesi: https://hasankorkmaz-ifl.com/
 * İFL [[MEB]] sitesi: https://ifl.meb.k12.tr/
-* ve Hasan Korkmaz'ın sitesi: https://hasankorkmaz-ifl.com/
+* İzmir Fen Liseliler Deneği, [[İFLDER]]: https://www.iflder.org.tr
 
 İletişim: iflbot35@gmail.com
